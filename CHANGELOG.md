@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-beta.2 (2026-12-22)
 
 - Goblin Workshop: choose tools for videos, 3D printing and electronics, and it installs them from Flathub
 - A new goblin and a painted wallpaper

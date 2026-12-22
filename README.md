@@ -33,7 +33,7 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
 
 ## Try it
 
-1. Download both parts of the ISO from the [beta release](https://github.com/z00mggwp/gobbos/releases/tag/v0.1.0-beta.1) and join them. The commands for Windows, Linux and macOS are on that page.
+1. Download both parts of the ISO from the [beta release](https://github.com/z00mggwp/gobbos/releases/tag/v0.1.0-beta.2) and join them. The commands for Windows, Linux and macOS are on that page.
 2. Start `gobbos.iso` in a virtual machine such as VirtualBox: type Debian (64-bit), 4 GB of memory or more.
 3. The desktop opens by itself. Nothing is installed until you open "Install GobbOS" in the dock.
 
