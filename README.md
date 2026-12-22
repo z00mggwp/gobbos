@@ -27,6 +27,8 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
          '----'           "Is not a bug. Is a mutation."
 ```
 
+![The Goblin Workshop: a list of tools to install](docs/workshop.png)
+
 ![A Windows program on GobbOS](docs/windows-program.png)
 
 ## Try it

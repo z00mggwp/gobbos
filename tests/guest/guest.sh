@@ -43,6 +43,7 @@ done
 check "the system has its own name" grep -qx 'NAME="GobbOS"' /etc/os-release
 check "there is an entry for the installer" grep -qx 'Name=Install GobbOS' /usr/share/applications/calamares-install-debian.desktop
 check "the goblin answers" gobb
+check "the settings of the live system are there" test -e /var/lib/live/config/gobbos
 check "boards on USB may be used" sh -c 'id -nG | tee /dev/stderr | grep -qw dialout'
 check "the reactor clock runs" sh -c 'grep -q org.gobbos.reactorclock ~/.config/plasma-org.kde.plasma.desktop-appletsrc && ! journalctl -b --no-pager | grep -i "reactorclock.*\(error\|cannot\|not a type\|unavailable\)" | tee /dev/stderr | grep .'
 gobbos-workshop & sleep 5; shot workshop

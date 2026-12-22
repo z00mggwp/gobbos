@@ -94,10 +94,10 @@ PlasmoidItem {
                 }
             }
             Text {
-                text: "reactor stable, " + (59 - root.now.getSeconds()) + " s to the next check"
+                text: "reactor stable, next check in " + (59 - root.now.getSeconds()) + " s"
                 color: "#c9ff9a"
                 font.family: "Inter"
-                font.pixelSize: Math.max(9, face.unit * 0.125)
+                font.pixelSize: Math.max(9, face.unit * 0.115)
             }
         }
     }

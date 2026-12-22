@@ -5,9 +5,6 @@ set -e
 
 user="${LIVE_USERNAME:-gobbos}"
 
-# Boards on USB, see the hook
-usermod -aG dialout "$user"
-
 # Straight to the desktop
 mkdir -p /etc/sddm.conf.d
 cat > /etc/sddm.conf.d/zz-live.conf << END

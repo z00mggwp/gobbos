@@ -20,5 +20,5 @@ lb config noauto \
   --iso-publisher "GobbOS project" \
   --iso-volume "GobbOS 0.1" \
   --image-name gobbos-0.1 \
-  --bootappend-live "boot=live components quiet splash username=gobbos hostname=gobbos user-fullname=GobbOS" \
+  --bootappend-live "boot=live components quiet splash username=gobbos user-default-groups=audio,cdrom,dialout,dip,floppy,video,plugdev,users,netdev,scanner,lpadmin,bluetooth hostname=gobbos user-fullname=GobbOS" \
   "$@"
