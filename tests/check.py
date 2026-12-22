@@ -68,5 +68,13 @@ if '--packages' in sys.argv:
     for x in sorted(set(packages) - found):
         problems.append(f'the package {x} is not in Debian 13')
 
+    for line in (chroot / 'usr/share/gobbos/workshop.txt').read_text('utf-8').splitlines():
+        app = line.split('|')[0]
+        try:
+            with urllib.request.urlopen(f'https://flathub.org/api/v2/appstream/{app}', timeout=60) as r:
+                check(json.load(r).get('id', '').removesuffix('.desktop') == app, f'{app} has another name on Flathub')
+        except OSError as e:
+            problems.append(f'the app {app} is not on Flathub: {e}')
+
 print('\n'.join(problems) or f'{len(files)} files and {len(packages)} packages: no problems found')
 sys.exit(bool(problems))

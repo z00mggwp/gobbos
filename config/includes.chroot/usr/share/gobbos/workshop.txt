@@ -1,0 +1,10 @@
+com.obsproject.Studio|OBS Studio: record and stream|on
+org.kde.kdenlive|Kdenlive: cut videos|on
+org.audacityteam.Audacity|Audacity: sound|off
+org.blender.Blender|Blender: 3D models and animation|off
+org.freecad.FreeCAD|FreeCAD: parts with exact sizes|off
+com.prusa3d.PrusaSlicer|PrusaSlicer: prepare 3D prints|on
+cc.arduino.IDE2|Arduino IDE: program boards|on
+org.kicad.KiCad|KiCad: circuits and boards|off
+org.inkscape.Inkscape|Inkscape: logos and SVG|off
+org.gimp.GIMP|GIMP: pictures|off

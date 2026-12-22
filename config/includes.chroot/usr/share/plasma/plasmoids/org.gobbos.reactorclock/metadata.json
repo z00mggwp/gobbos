@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.gobbos.reactorclock",
+        "Name": "Reactor Clock",
+        "Description": "A clock that glows a little too much",
+        "Icon": "gobbos",
+        "Category": "Date and Time",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "GobbOS project"
+            }
+        ]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

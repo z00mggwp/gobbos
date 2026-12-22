@@ -11,6 +11,9 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
 - **Radioactive look:** goblin logo, reactor wallpaper, green windows, folders, terminal, start screen and installer. "GobbOS Light" is the same in daylight
 - **A real system below the joke:** Debian 13 with its security updates, KDE Plasma 6, Firefox, backups and Flathub apps
 - **Windows programs:** `.exe` and `.msi` files open with [Wine](https://www.winehq.org/), after a question
+- **Goblin Workshop** in the dock: tick OBS, Kdenlive, Blender, FreeCAD, PrusaSlicer, KiCad, Arduino IDE and more, and it installs them
+- **Boards just work:** Arduino, ESP32 and 3D printers on USB need no extra rights
+- **A reactor clock** on the desktop, which checks the reactor every minute
 - **The firewall is on**, and no program listens to the network
 - `gobb` in the terminal:
 
@@ -54,4 +57,4 @@ Every build is started, used and installed on an empty virtual disk by a test, w
 
 ## Licenses
 
-Code: MIT. Artwork: CC0. Not made by or connected with Debian, KDE or Microsoft. No goblins were irradiated.
+Code: MIT. Artwork: CC0. Not made by or connected with Debian, KDE or Microsoft. The humor and the workshop are a bow to the maker videos of [Goblinhan Yıkan](https://www.youtube.com/@GoblinhanYikan), who has nothing to do with this project. No goblins were irradiated.

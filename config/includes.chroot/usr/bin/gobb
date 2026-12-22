@@ -5,13 +5,19 @@
 memory=$(awk '/^MemTotal/ {t = $2} /^MemAvailable/ {a = $2} END {printf "%.1f of %.1f GB", (t - a) / 1048576, t / 1048576}' /proc/meminfo)
 disk=$(df -h / | awk 'NR == 2 {print $3 " of " $2}')
 up=$(awk '{printf "%d h %d min", $1 / 3600, $1 % 3600 / 60}' /proc/uptime)
-case $(($(date +%s) % 6)) in
+case $(($(date +%s) % 12)) in
     0) says="Reactor is fine. Smoke is normal." ;;
     1) says="Goblin found your files. Goblin put them back." ;;
     2) says="Green means go. Everything is green." ;;
     3) says="Do not lick the barrels. Again." ;;
     4) says="Goblin does backups. Do you?" ;;
-    *) says="Is not a bug. Is a mutation." ;;
+    5) says="Is not a bug. Is a mutation." ;;
+    6) says="Does it have a USB-C port? It will." ;;
+    7) says="Flea market. Two coins. Works. Probably." ;;
+    8) says="More solder. Always more solder." ;;
+    9) says="Print failed at 98 percent. Goblin calls it art." ;;
+    10) says="Warranty is gone. Goblin is happy." ;;
+    *) says="Measured once. Cut twice. Still too short." ;;
 esac
 if [ -t 1 ]; then g=$(printf '\033[92m') y=$(printf '\033[93m') n=$(printf '\033[0m'); else g='' y='' n=''; fi
 cat << END

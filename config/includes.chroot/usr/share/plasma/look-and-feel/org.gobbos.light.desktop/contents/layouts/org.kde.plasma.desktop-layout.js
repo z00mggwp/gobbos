@@ -39,6 +39,7 @@ var launchers = [
     "applications:org.kde.discover.desktop",
     "applications:org.kde.kate.desktop",
     "applications:org.kde.konsole.desktop",
+    "applications:gobbos-workshop.desktop",
     "applications:systemsettings.desktop"
 ];
 // The installer is only in the live system; it removes itself from the installed one
@@ -53,4 +54,5 @@ for (var i = 0; i < all.length; i++) {
     all[i].wallpaperPlugin = "org.kde.image";
     all[i].currentConfigGroup = ["Wallpaper", "org.kde.image", "General"];
     all[i].writeConfig("Image", "file:///usr/share/wallpapers/GobbOS/");
+    all[i].addWidget("org.gobbos.reactorclock", 48, 64, 330, 104);
 }

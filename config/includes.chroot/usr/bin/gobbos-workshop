@@ -1,0 +1,25 @@
+#!/bin/sh
+# Shows the tools for makers and video people, and installs the chosen ones from Flathub.
+# gobbos-workshop --install ID ... does it without the window.
+set -eu
+title='Goblin Workshop'
+if [ "${1:-}" = --install ]; then
+    shift
+    echo "Goblin fetches: $*"
+    echo
+    if flatpak install --system -y flathub "$@"; then echo; echo 'Done. They are in the menu now.'; else echo; echo 'That did not work. Is there internet?'; fi
+    printf 'Press Enter to close. '
+    read -r _
+    exit 0
+fi
+set --
+while IFS='|' read -r id text state; do
+    # What is there already needs no tick
+    if flatpak info "$id" > /dev/null 2>&1; then text="$text (installed)"; state=off; fi
+    set -- "$@" "$id" "$text" "$state"
+done < /usr/share/gobbos/workshop.txt
+chosen=$(kdialog --title "$title" --icon gobbos --separate-output --checklist 'What do you want to build today? The tools come from Flathub and need internet.' "$@") || exit 0
+[ -n "$chosen" ] || exit 0
+# The names have no spaces, so splitting them is right
+# shellcheck disable=SC2086
+exec konsole --hide-menubar -e gobbos-workshop --install $chosen

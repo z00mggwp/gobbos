@@ -97,6 +97,7 @@ try:
         ('the installer has removed itself', '/calamares' not in output),
         ('it started with ' + firmware, ('\n/sys/firmware/efi' in output) == (firmware == 'uefi')),
         ('the user may administer', '(sudo)' in output),
+        ('the user may use boards on USB', '(dialout)' in output),
     ]:
         print('%s %s: %s' % ('ok  ' if ok else 'FAIL', firmware, what))
         if not ok:

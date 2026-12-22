@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Goblin Workshop
+Comment=Install tools for 3D printing, electronics and videos
+Exec=gobbos-workshop
+Icon=applications-engineering
+Categories=System;
