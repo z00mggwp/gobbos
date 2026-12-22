@@ -35,13 +35,29 @@ class VM:
         self.command('qmp_capabilities')
 
     def command(self, name, **arguments):
-        self.socket.sendall((json.dumps({'execute': name, 'arguments': arguments}) + '\n').encode())
+        try:
+            self.socket.sendall((json.dumps({'execute': name, 'arguments': arguments}) + '\n').encode())
+        except OSError:
+            self.ended()
         while True:
-            answer = json.loads(self.lines.readline())
+            try:
+                line = self.lines.readline()
+            except OSError:
+                line = ''
+            if not line:
+                self.ended()
+            answer = json.loads(line)
             if 'error' in answer:
                 raise RuntimeError('%s: %s' % (name, answer['error']))
             if 'return' in answer:
                 return answer['return']
+
+    def ended(self):
+        """Says why the virtual machine is gone, which is a problem of this computer and not of the guest"""
+        code = self.process.wait(timeout=30)
+        for command in (['sudo', 'dmesg', '-T'], ['free', '-m'], ['df', '-h', '.']):
+            print('\n'.join(subprocess.run(command, capture_output=True, text=True).stdout.split('\n')[-15:]))
+        raise RuntimeError('the virtual machine has ended with code %s' % code)
 
     def picture(self, name):
         """Takes a screenshot and returns the path of the .ppm file"""

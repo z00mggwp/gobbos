@@ -71,6 +71,7 @@ for places in /usr/share/icons/Papirus/*/places; do
         target=$(readlink "$link")
         case $target in *-blue*) green=$(echo "$target" | sed 's/-blue/-green/'); [ ! -e "$places/$green" ] || ln -sf "$green" "$link" ;; esac
     done
+    [ ! -e "$places/folder-green.svg" ] || [ ! -e "$places/../apps/system-file-manager.svg" ] || ln -sf ../places/folder-green.svg "$places/../apps/system-file-manager.svg"
 done
 readlink /usr/share/icons/Papirus/48x48/places/folder.svg | grep -q green
 

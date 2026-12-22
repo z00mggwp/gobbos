@@ -2,6 +2,8 @@
 
 A Linux desktop run by a goblin next to a leaking reactor. Everything is green. It also opens Windows programs with a double click.
 
+![The desktop of GobbOS: a goblin looks over a hill, next to two reactors](docs/desktop.png)
+
 > **Status: for virtual machines.** It has **not** been tried on a real computer. **Do not install it on a computer with files you need.** "Erase disk" in the installer deletes everything on that disk.
 
 ## What is in it
@@ -21,6 +23,8 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
         \ vVVv /          Disk    7.1 of 40G
          '----'           "Is not a bug. Is a mutation."
 ```
+
+![A Windows program on GobbOS](docs/windows-program.png)
 
 ## Try it
 
