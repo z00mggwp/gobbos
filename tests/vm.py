@@ -3,6 +3,7 @@ import json
 import os
 import socket
 import subprocess
+import sys
 import tempfile
 import time
 
@@ -57,6 +58,10 @@ class VM:
         code = self.process.wait(timeout=30)
         for command in (['sudo', 'dmesg', '-T'], ['free', '-m'], ['df', '-h', '.']):
             print('\n'.join(subprocess.run(command, capture_output=True, text=True).stdout.split('\n')[-15:]))
+        if code < 0:
+            # QEMU itself has crashed, sometimes it does that with UEFI. The workflow tries again after 75.
+            print('QEMU has crashed with signal %d' % -code, flush=True)
+            sys.exit(75)
         raise RuntimeError('the virtual machine has ended with code %s' % code)
 
     def picture(self, name):
@@ -102,7 +107,7 @@ class VM:
             if text in self.output():
                 return True
             if self.process.poll() is not None:
-                raise RuntimeError('the virtual machine has ended')
+                self.ended()
             time.sleep(1)
         return False
 

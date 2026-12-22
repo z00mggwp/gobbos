@@ -2,7 +2,7 @@
 
 A Linux desktop run by a goblin next to a leaking reactor. Everything is green. It also opens Windows programs with a double click.
 
-![The desktop of GobbOS: a goblin looks over a hill, next to two reactors](docs/desktop.png)
+![The desktop of GobbOS: a goblin with welding goggles grins over a hill, behind it a glowing nuclear plant in a swamp](docs/desktop.png)
 
 > **Status: beta, for virtual machines.** It has **not** been tried on a real computer. **Do not install it on a computer with files you need.** "Erase disk" in the installer deletes everything on that disk.
 
@@ -59,4 +59,4 @@ Every build is started, used and installed on an empty virtual disk by a test, w
 
 ## Licenses
 
-Code: MIT. Artwork: CC0. Not made by or connected with Debian, KDE or Microsoft. The humor and the workshop are a bow to the maker videos of [Goblinhan Yıkan](https://www.youtube.com/@GoblinhanYikan), who has nothing to do with this project. No goblins were irradiated.
+Code: MIT. Artwork: CC0, the goblin and the wallpaper were made with an image generator. Not made by or connected with Debian, KDE or Microsoft. The humor and the workshop are a bow to the maker videos of [Goblinhan Yıkan](https://www.youtube.com/@GoblinhanYikan), who has nothing to do with this project. No goblins were irradiated.

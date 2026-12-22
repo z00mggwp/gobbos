@@ -31,9 +31,11 @@ printf 'GobbOS 0.1 \\n \\l\n\n' > /etc/issue
 # Pictures
 images=/usr/share/wallpapers/GobbOS/contents/images
 mkdir -p "$images"
-rsvg-convert -w 3840 -h 2160 /usr/share/gobbos/wallpaper.svg -o "$images/3840x2160.png"
+rsvg-convert -w 2560 -h 1440 /usr/share/gobbos/wallpaper.svg -o "$images/2560x1440.png"
 rsvg-convert -w 1920 -h 1080 /usr/share/gobbos/wallpaper.svg -o "$images/1920x1080.png"
 rsvg-convert -w 640 -h 360 /usr/share/gobbos/wallpaper.svg -o /usr/share/wallpapers/GobbOS/contents/screenshot.png
+# A picture that could not be read would only be empty
+[ "$(stat -c %s "$images/1920x1080.png")" -gt 500000 ]
 theme=/usr/share/plymouth/themes/gobbos
 rsvg-convert -w 160 -h 160 /usr/share/gobbos/logo.svg -o "$theme/logo.png"
 printf '<svg xmlns="http://www.w3.org/2000/svg" width="280" height="6"><rect width="280" height="6" rx="3" fill="#1f4a2a"/></svg>' | rsvg-convert -o "$theme/track.png"

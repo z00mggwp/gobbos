@@ -16,4 +16,4 @@ config/bootstrap
 config/chroot
 config/common
 config/source
-config/includes.chroot/usr/share/gobbos/wallpaper.svg
+config/includes.chroot/usr/share/gobbos/wallpaper.*

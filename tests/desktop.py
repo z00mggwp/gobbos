@@ -26,12 +26,12 @@ def near(a, b, distance=18):
 start, now = read(sys.argv[1]), read(sys.argv[2])
 bar = [pixel(now, x, 0.012) for x in (0.3, 0.5, 0.65)]
 ground = [pixel(now, x, 0.985) for x in (0.01, 0.99)]
-sky = pixel(now, 0.02, 0.12)
+steam = max((pixel(now, x, y) for x in (0.84, 0.87, 0.9, 0.93) for y in (0.13, 0.17, 0.2)), key=lambda p: p[1])
 checks = {
     'the picture changed since the start': start[2] != now[2],
     f'the bar at the top is dark green {bar}': all(near(p, (18, 36, 24), 22) for p in bar),
-    f'the wallpaper is dark at the bottom {ground}': all(near(p, (10, 30, 16)) for p in ground),
-    f'the wallpaper is a green sky at the top {sky}': sky[1] > 62 and sky[1] > sky[0] + 25 and sky[1] > sky[2] + 15,
+    f'the wallpaper is dark at the bottom {ground}': all(near(p, (3, 10, 5)) for p in ground),
+    f'the reactor glows {steam}': steam[1] > 140 and steam[1] > steam[2] + 60,
 }
 for text, ok in checks.items():
     print('ok  ' if ok else 'FAIL', text)

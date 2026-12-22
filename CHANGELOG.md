@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Goblin Workshop: choose tools for videos, 3D printing and electronics, and it installs them from Flathub
+- A new goblin and a painted wallpaper
 - A reactor clock on the desktop
 - Arduino, ESP32 and 3D printers on USB can be used at once
 - The goblin has more opinions

@@ -15,7 +15,7 @@ def picture(bar, sky, ground):
     return f'P6\n{W} {H}\n255\n'.encode() + b''.join(rows)
 
 
-night, green, dark = (10, 30, 16), (20, 84, 46), (18, 36, 24)
+night, green, dark = (3, 10, 5), (150, 230, 40), (18, 36, 24)
 menu = picture(night, night, night)
 cases = {
     'desktop': (picture(dark, green, night), 0),
