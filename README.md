@@ -4,7 +4,7 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
 
 ![The desktop of GobbOS: a goblin looks over a hill, next to two reactors](docs/desktop.png)
 
-> **Status: for virtual machines.** It has **not** been tried on a real computer. **Do not install it on a computer with files you need.** "Erase disk" in the installer deletes everything on that disk.
+> **Status: beta, for virtual machines.** It has **not** been tried on a real computer. **Do not install it on a computer with files you need.** "Erase disk" in the installer deletes everything on that disk.
 
 ## What is in it
 
@@ -28,8 +28,8 @@ A Linux desktop run by a goblin next to a leaking reactor. Everything is green. 
 
 ## Try it
 
-1. Open the latest green run of [Build GobbOS](https://github.com/z00mggwp/gobbos/actions/workflows/build.yml?query=branch%3Amain+is%3Asuccess) and download `gobbos-iso`. You need to be signed in to GitHub, and the file is there for 14 days.
-2. Unpack it and start the `.iso` in a virtual machine such as VirtualBox: type Debian (64-bit), 4 GB of memory or more.
+1. Download both parts of the ISO from the [beta release](https://github.com/z00mggwp/gobbos/releases/tag/v0.1.0-beta.1) and join them. The commands for Windows, Linux and macOS are on that page.
+2. Start `gobbos.iso` in a virtual machine such as VirtualBox: type Debian (64-bit), 4 GB of memory or more.
 3. The desktop opens by itself. Nothing is installed until you open "Install GobbOS" in the dock.
 
 | Shortcut | |
