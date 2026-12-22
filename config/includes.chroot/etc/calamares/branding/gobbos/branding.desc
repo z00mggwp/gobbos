@@ -1,0 +1,30 @@
+---
+componentName: gobbos
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 900px,600px
+windowPlacement: center
+sidebar: widget
+navigation: widget
+strings:
+    productName: GobbOS
+    shortProductName: GobbOS
+    version: "0.1"
+    shortVersion: "0.1"
+    versionedName: GobbOS 0.1
+    shortVersionedName: GobbOS 0.1
+    bootloaderEntryName: GobbOS
+    productUrl: https://github.com/z00mggwp/gobbos
+    supportUrl: https://github.com/z00mggwp/gobbos/issues
+images:
+    productLogo: logo.png
+    productIcon: logo.png
+    productWelcome: welcome.png
+slideshow: show.qml
+slideshowAPI: 2
+style:
+    SidebarBackground: "#0a1e10"
+    SidebarText: "#e2fae0"
+    SidebarTextCurrent: "#0a1e10"
+    SidebarBackgroundCurrent: "#7cff2b"

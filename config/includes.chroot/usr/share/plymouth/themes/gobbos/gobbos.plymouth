@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=GobbOS
+Description=The start screen of GobbOS
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/gobbos
+ScriptFile=/usr/share/plymouth/themes/gobbos/gobbos.script

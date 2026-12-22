@@ -1,0 +1,24 @@
+#!/bin/sh
+# The goblin of the house: shows the system, and has an opinion about it.
+. /etc/os-release
+memory=$(awk '/^MemTotal/ {t = $2} /^MemAvailable/ {a = $2} END {printf "%.1f of %.1f GB", (t - a) / 1048576, t / 1048576}' /proc/meminfo)
+disk=$(df -h / | awk 'NR == 2 {print $3 " of " $2}')
+up=$(awk '{printf "%d h %d min", $1 / 3600, $1 % 3600 / 60}' /proc/uptime)
+case $(($(date +%s) % 6)) in
+    0) says="Reactor is fine. Smoke is normal." ;;
+    1) says="Goblin found your files. Goblin put them back." ;;
+    2) says="Green means go. Everything is green." ;;
+    3) says="Do not lick the barrels. Again." ;;
+    4) says="Goblin does backups. Do you?" ;;
+    *) says="Is not a bug. Is a mutation." ;;
+esac
+if [ -t 1 ]; then g=$(printf '\033[92m') y=$(printf '\033[93m') n=$(printf '\033[0m'); else g='' y='' n=''; fi
+cat << END
+$g  |\      ____      /|
+  | \   .'    '.   / |    $n$PRETTY_NAME
+$g   \ '-/ $y\\    /$g \\-' /     $n$(uname -sr)
+$g    '-.| $y(o)(o)$g |.-'      ${n}Up      $up
+$g       |   ^^   |         ${n}Memory  $memory
+$g        \\ vVVv /          ${n}Disk    $disk
+$g         '----'           $n"$says"
+END

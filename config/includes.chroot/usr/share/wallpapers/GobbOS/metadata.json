@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "GobbOS project"
+            }
+        ],
+        "Id": "GobbOS",
+        "License": "CC0-1.0",
+        "Name": "GobbOS: the goblin at the reactor"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "org.gobbos.dark.desktop",
+        "Name": "GobbOS Dark",
+        "Description": "The dark look of GobbOS",
+        "License": "MIT",
+        "Authors": [
+            {
+                "Name": "GobbOS project"
+            }
+        ],
+        "Category": ""
+    },
+    "X-Plasma-APIVersion": "2"
+}
