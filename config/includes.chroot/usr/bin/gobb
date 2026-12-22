@@ -1,5 +1,6 @@
 #!/bin/sh
 # The goblin of the house: shows the system, and has an opinion about it.
+# shellcheck disable=SC1091
 . /etc/os-release
 memory=$(awk '/^MemTotal/ {t = $2} /^MemAvailable/ {a = $2} END {printf "%.1f of %.1f GB", (t - a) / 1048576, t / 1048576}' /proc/meminfo)
 disk=$(df -h / | awk 'NR == 2 {print $3 " of " $2}')
