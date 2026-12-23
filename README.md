@@ -1,3 +1,5 @@
+> **Note:** This project is no longer actively developed. The code and releases stay available.
+
 # GobbOS
 
 A Linux desktop run by a goblin next to a leaking reactor. Everything is green. It also opens Windows programs with a double click.
